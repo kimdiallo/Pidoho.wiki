@@ -12,3 +12,4 @@
 
 * [ ] an other computer Mac, PC ore Linux driven Computer 
 
+### The operating System
