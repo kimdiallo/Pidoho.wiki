@@ -5,4 +5,5 @@
    * [Who and why](#Who-and-why)
 
 ### [Let's get strted](https://github.com/kimdiallo/RPi-docker-homebridge/wiki/Getting-started) 
-   * [Get the operating system](https://github.com/kimdiallo/RPi-docker-homebridge/wiki/Getting-started#The-operating-system)
+   * [ preperation ](https://github.com/kimdiallo/RPi-docker-homebridge/wiki/Getting-started#preperation)   
+   * [ the operating system](https://github.com/kimdiallo/RPi-docker-homebridge/wiki/Getting-started#The-operating-system)
