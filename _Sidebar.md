@@ -1,5 +1,8 @@
-**RPi docker homebridge Manual**
+# ***RPi docker homebridge Manual***
  
- * [Home](https://github.com/kimdiallo/RPi-docker-homebridge/wiki)
+### [Introduce](https://github.com/kimdiallo/RPi-docker-homebridge/wiki)
+   * [What and why](#What-and-why)
+   * [Who and why](#Who-and-why)
 
- * [Let's get strted](https://github.com/kimdiallo/RPi-docker-homebridge/wiki) 
+### [Let's get strted](https://github.com/kimdiallo/RPi-docker-homebridge/wiki) 
+   * [The operating system](#The-operating-system)
