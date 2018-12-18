@@ -1,6 +1,6 @@
-# Let's get ready to rumble!
+## Preparation
 
-You are ready to tackle this chapter if you keep the following ingredients in mind: 
+### First of all, you need the following equipment: 
 
 * [ ] a Raspberry Pi
 
@@ -8,7 +8,7 @@ You are ready to tackle this chapter if you keep the following ingredients in mi
 
 * [ ] a microSD card with matching adapter
 
-* [ ] a network connection 
+* [ ] an internet connection 
 
 * [ ] an other computer Mac, PC ore Linux driven Computer 
 
