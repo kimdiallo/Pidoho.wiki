@@ -22,8 +22,7 @@ Now the downloaded image must be written to the microSD card. How it works depen
 
 <details>
 <summary>
-
-# macOS
+### macOS
 </summary>
 <p>
 
@@ -32,12 +31,13 @@ Now the downloaded image must be written to the microSD card. How it works depen
 ```python
 print("hello world!")
 ```
+
+</details>
 
 
 <details>
 <summary>
-
-# Linux
+### Linux
 </summary>
 <p>
 
@@ -46,11 +46,13 @@ print("hello world!")
 ```python
 print("hello world!")
 ```
+
+</details>
+
 
 <details>
 <summary>
-
-# Windows 
+### Windows 
 </summary>
 <p>
 
@@ -59,3 +61,5 @@ print("hello world!")
 ```python
 print("hello world!")
 ```
+
+</details>
