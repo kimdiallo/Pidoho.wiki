@@ -1,6 +1,7 @@
 ## Preparation
 
 ### First of all, you need the following equipment: 
+---
 
 * a Raspberry Pi
 
@@ -12,7 +13,8 @@
 
 * an other computer Mac, PC ore Linux driven Computer 
 
-
+\
+\
 ### Initial setup
 ---
 
@@ -62,7 +64,8 @@ diskutil list
 ```bash 
 diskutil unmountDisk /dev/DISK
 ```
-
+\
+\
 
 </details>
 
