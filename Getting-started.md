@@ -12,21 +12,56 @@
 
 * an other computer Mac, PC ore Linux driven Computer 
 
-### The operating System
+### Initial setup
 
-First download the latest image version of HypriotOS from there [GitHub Repo](https://github.com/hypriot/image-builder-rpi/releases/latest)
+[Download](https://github.com/hypriot/image-builder-rpi/releases/download/v1.9.0/hypriotos-rpi-v1.9.0.img.zip) the latest image of [HypriotOS](https://blog.hypriot.com/)
 
 ###### Other distributions on the Pi with current docker may also do it, but I highly recommend HypriotOS and expose all the rest of this manual to it.
 
-Now the downloaded image must be written to the microSD card. How it works depends on the operating system on your computer
+Now the image must be written to the microSD card. How it works depends on the operating system on your computer
 
 <details>
 <summary>
-### macOS
+
+##### macOS / Linux 
+
 </summary>
 <p>
 
-#### yes, even hidden code blocks!
+1. Open a terminal. On Linux with GUI you can do it with `ctrl+alt+t` and for macOS just type `terminal`in spotlight or read [this](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac) for further information.
+
+2. Enter the directory where the previously downloaded image is located. most widely used and therefore our example is `Downloads`.
+
+```bash
+cd Downloads 
+```
+
+3. Unpack the downloaded file.
+
+```bash
+unzip hypriotos-rpi-v1.9.0.img.zip 
+```
+
+4. Insert the microSD card. 
+
+5. Locate the microSD card on your System 
+
+<details>
+<summary>
+macOS  
+</summary>
+<p>
+
+```python
+print("hello world!")
+```
+</details>
+
+<details>
+<summary>
+Linux 
+</summary>
+<p>
 
 ```python
 print("hello world!")
@@ -35,24 +70,15 @@ print("hello world!")
 </details>
 
 
-<details>
-<summary>
-### Linux
-</summary>
-<p>
 
-#### yes, even hidden code blocks!
 
-```python
-print("hello world!")
-```
 
 </details>
 
 
 <details>
 <summary>
-### Windows 
+Windows 
 </summary>
 <p>
 
