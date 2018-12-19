@@ -109,6 +109,11 @@ sudo dd bs=1M if=hypriotos-rpi-v1.9.0.img of=/dev/DISK
 
 7. Connect the Raspberry Pi to your router and the power adapter. Wait 2 minutes.
 
+8. Establish a SSH connection to your Raspberry Pi. The default password is "hypriot"
+```bash
+ssh pirate@black-pearl.local
+```
+
 
 
 </details>
