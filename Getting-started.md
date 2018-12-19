@@ -12,8 +12,9 @@
 * an internet connection 
 
 * an other computer Mac, PC ore Linux driven Computer 
+	
+<br/>
 
-\
 
 ### Initial setup
 ---
@@ -64,7 +65,8 @@ diskutil list
 ```bash 
 diskutil unmountDisk /dev/DISK
 ```
-\
+
+<br/>
 
 </details>
 
@@ -80,13 +82,15 @@ print("hello world!")
 
 </details>
 
-\
+<br/>
+
 6.
 
 
 
 </details>
-\
+
+<br/>
 
 <details>
 <summary>
