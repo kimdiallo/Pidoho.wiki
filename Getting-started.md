@@ -14,7 +14,6 @@
 * an other computer Mac, PC ore Linux driven Computer 
 
 \
-\
 ### Initial setup
 ---
 
@@ -65,7 +64,6 @@ diskutil list
 diskutil unmountDisk /dev/DISK
 ```
 \
-\
 
 </details>
 
@@ -81,12 +79,13 @@ print("hello world!")
 
 </details>
 
+\
 6.
 
 
 
 </details>
-
+\
 
 <details>
 <summary>
