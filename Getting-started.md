@@ -107,11 +107,7 @@ sudo dd bs=1M if=hypriotos-rpi-v1.9.0.img of=/dev/DISK
 
 6. Eject the microSD and put it in the Raspberry Pi.
 
-7. Connect the Raspberry Pi to your Router with the network cable.
-
-8. Connect the Raspberry Pi to the power adapter and wait 2 minutes.
-
-9. 
+7. Connect the Raspberry Pi to your router and the power adapter. Wait 2 minutes.
 
 
 
