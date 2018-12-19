@@ -22,9 +22,7 @@ Now the image must be written to the microSD card. How it works depends on the o
 
 <details>
 <summary>
-
-##### macOS / Linux 
-
+macOS / Linux 
 </summary>
 <p>
 
@@ -69,7 +67,7 @@ print("hello world!")
 
 </details>
 
-
+6.
 
 
 
