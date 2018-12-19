@@ -42,9 +42,7 @@ cd Downloads
 unzip hypriotos-rpi-v1.9.0.img.zip 
 ```
 
-4. Insert the microSD card. 
-
-5. Locate the microSD card on your System 
+4. Insert and locate the microSD card. 
 
 <details>
 <summary>
@@ -56,12 +54,13 @@ on macOS
 ```bash 
 diskutil list
 ```
+ * Insert the microSD card.
 
- * Identify the disk of your microSD card. `/dev/disk3` for example. If you are not sure, remove the card and `diskutil list` again, insert the cart and one more run of `diskutil list`. the newly added disk is the microSD card. 
+ * Run `diskutil list` once again and see which disk has been added, this is your microSD. Notice the location of it, for disk3 this would have to be `/dev/disk3` for example. :warning: Please be really sure! Accidentally overwrite the wrong disk can be very annoying.
 
- *  
+ * Unmount the disk. For this replace the `/dev/DISK` with the previously determined one. 
 ```bash 
-diskutil list
+diskutil unmountDisk /dev/DISK
 ```
 
 
