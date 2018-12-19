@@ -23,7 +23,7 @@
 
 ###### Other distributions on the Pi with current docker may also do it, but I highly recommend HypriotOS and expose all the rest of this manual to it.
 
-Now the image must be written to the microSD card. How it works depends on the operating system on your computer
+The image have to be written on a microSD card. How that works depends on the operating system you use.
 
 <details>
 <summary>
@@ -31,9 +31,9 @@ macOS / Linux
 </summary>
 <p>
 
-1. Open a terminal. On Linux with GUI you can do it with `ctrl+alt+t` and for macOS just type `terminal`in spotlight or read [this](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac) for further information.
+1. Open a terminal. On Linux systems with GUI you can do it with `ctrl+alt+t` and for macOS just type `terminal`in spotlight or read [this](https://support.apple.com/guide/terminal/open-or-quit-terminal-apd5265185d-f365-44cb-8b09-71a064a42125/mac) for further information.
 
-2. Enter the directory where the previously downloaded image is located. most widely used and therefore our example is `Downloads`.
+2. Enter the directory where the previously downloaded image is located. Most widely used and therefore our example is `Downloads`.
 
 ```bash
 cd Downloads 
@@ -59,12 +59,15 @@ diskutil list
 ```
  * Insert the microSD card.
 
- * Run `diskutil list` once again and see which disk has been added, this is your microSD. Notice the location of it, for disk3 this would have to be `/dev/disk3` for example. :warning: Please be really sure! Accidentally overwrite the wrong disk can be very annoying.
+ * Run `diskutil list` once again and see which disk has been added, this is your microSD. Notice the location of it, for disk3 this would have to be `/dev/disk3` for example.
+
+ :warning: Please be really sure that you have identified the correct disk! Accidentally overwrite the wrong disk can be very annoying. :warning:
 
  * Unmount the disk. For this replace the `/dev/DISK` with the previously determined one. 
 ```bash 
 diskutil unmountDisk /dev/DISK
 ```
+:point_up: Replace `DISK` with the previously determined one.
 
 <br/>
 
@@ -84,7 +87,7 @@ print("hello world!")
 
 <br/>
 
-6.
+5.
 
 
 
