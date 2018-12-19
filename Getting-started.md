@@ -53,17 +53,16 @@ on macOS
 </summary>
 <p>
 
- * Get information about all available disks.
+ * Get information about the available disks without the microSD.
 ```bash 
 diskutil list
 ```
+
  * Insert the microSD card.
 
- * Run `diskutil list` once again and see which disk has been added, this is your microSD. Notice the location of it, for disk3 this would have to be `/dev/disk3` for example.
+ * Run `diskutil list` once again and see which disk has appeared, this is your microSD. Notice the location of it, for disk3 this would have to be `/dev/disk3` for example. <br/> :warning: Please be really sure that you have identified the correct disk! Accidentally overwrite the wrong disk can be very annoying. :warning:
 
- :warning: Please be really sure that you have identified the correct disk! Accidentally overwrite the wrong disk can be very annoying. :warning:
-
- * Unmount the disk. For this replace the `/dev/DISK` with the previously determined one. 
+ * Unmount the disk.
 ```bash 
 diskutil unmountDisk /dev/DISK
 ```
@@ -79,15 +78,40 @@ Linux
 </summary>
 <p>
 
-```python
-print("hello world!")
+ * Get information about the available disks without the microSD.
+```bash 
+lsblk
 ```
+
+ * Insert the microSD card.
+
+ * Run `lsblk` once again and see which disk has appeared, this is your microSD. Notice the location of it. This will be something like `/dev/mmcblk2` or `/dev/sd1` for example. <br/> :warning: Please be really sure that you have identified the correct disk! Accidentally overwrite the wrong disk can be very annoying. :warning:
+
+ * If a partition from the microSD is already mounted, unmount them.
+```bash 
+unmount /dev/DISK
+```
+:point_up: Replace `DISK` with the previously determined one.
+
+<br/>
 
 </details>
 
 <br/>
 
-5.
+5. Copying the image to the microSD.
+```bash 
+sudo dd bs=1M if=hypriotos-rpi-v1.9.0.img of=/dev/DISK
+```
+:point_up: You have to replace `DISK` again, enter your password and then be patient, this step takes a bit longer.
+
+6. Eject the microSD and put it in the Raspberry Pi.
+
+7. Connect the Raspberry Pi to your Router with the network cable.
+
+8. Connect the Raspberry Pi to the power adapter and wait 2 minutes.
+
+9. 
 
 
 
