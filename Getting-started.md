@@ -12,7 +12,9 @@
 
 * an other computer Mac, PC ore Linux driven Computer 
 
+
 ### Initial setup
+---
 
 [Download](https://github.com/hypriot/image-builder-rpi/releases/download/v1.9.0/hypriotos-rpi-v1.9.0.img.zip) the latest image of [HypriotOS](https://blog.hypriot.com/)
 
@@ -46,13 +48,23 @@ unzip hypriotos-rpi-v1.9.0.img.zip
 
 <details>
 <summary>
-macOS  
+on macOS  
 </summary>
 <p>
 
-```python
-print("hello world!")
+ * Get information about all available disks.
+```bash 
+diskutil list
 ```
+
+ * Identify the disk of your microSD card. `/dev/disk3` for example. If you are not sure, remove the card and `diskutil list` again, insert the cart and one more run of `diskutil list`. the newly added disk is the microSD card. 
+
+ *  
+```bash 
+diskutil list
+```
+
+
 </details>
 
 <details>
