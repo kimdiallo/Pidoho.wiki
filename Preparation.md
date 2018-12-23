@@ -14,7 +14,10 @@ And setup guides:
 
 [Linux](https://blog.hypriot.com/getting-started-with-docker-and-linux-on-the-raspberry-pi)
 
-## Options 
+<br/>
+
+
+## Optional 
 
 Everything else is optional and depends on what you would like to control or automate. To name a few examples: 
 
