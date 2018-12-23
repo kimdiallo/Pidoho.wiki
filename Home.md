@@ -4,7 +4,7 @@
          <img src="https://cl.ly/99e68ac49cef/Logo2x.png" height="100">
 </p>
 
-# The Dokumentation
+# The Documentation
 
 ### [Preperation](https://github.com/kimdiallo/RPi-docker-homebridge/wiki/Getting-started) 
    * [ Requirements ](https://github.com/kimdiallo/RPi-docker-homebridge/wiki/Getting-started#preperation)   
