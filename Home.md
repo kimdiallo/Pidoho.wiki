@@ -8,3 +8,4 @@
 
 ### [Preperation](https://github.com/kimdiallo/RPi-docker-homebridge/wiki/Getting-started) 
    * [ Requirements ](https://github.com/kimdiallo/RPi-docker-homebridge/wiki/Getting-started#preperation)   
+   * [ Optional ](https://github.com/kimdiallo/Pidoho/wiki/Preparation#optional)
