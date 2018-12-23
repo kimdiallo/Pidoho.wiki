@@ -14,3 +14,9 @@
    * [ Install ](https://github.com/kimdiallo/Pidoho/wiki/Get-started#Install)
    * [ Setup ](https://github.com/kimdiallo/Pidoho/wiki/Get-started#Setup)
 
+###  [ Plugins ](https://github.com/kimdiallo/Pidoho/wiki/Plugins)
+   * [ broadlink-rm ](https://github.com/kimdiallo/Pidoho/wiki/Plugins#broadlink-rm)
+   * [ gpio-device ](https://github.com/kimdiallo/Pidoho/wiki/Plugins#gpio-device)
+   * [ dht ](https://github.com/kimdiallo/Pidoho/wiki/Plugins#dht)
+   * [ script2 ](https://github.com/kimdiallo/Pidoho/wiki/Plugins#script2)
+   * [ platform-maxcube ](https://github.com/kimdiallo/Pidoho/wiki/Plugins#platform-maxcube)
