@@ -6,8 +6,8 @@
 
 # The Documentation
 
-###  [ Preperation ](https://github.com/kimdiallo/Pidoho/wiki/Preperation)  
-   * [ Requirements ](https://github.com/kimdiallo/Pidoho/wiki/Preperation#Requirements)   
+###  [ Preperation ](https://github.com/kimdiallo/Pidoho/wiki/Preparation)  
+   * [ Requirements ](https://github.com/kimdiallo/Pidoho/wiki/Preparation#Requirements)   
    * [ Optional ](https://github.com/kimdiallo/Pidoho/wiki/Preparation#optional)
 
 ###  [ Get started ](https://github.com/kimdiallo/Pidoho/wiki/Get-started)
