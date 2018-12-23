@@ -6,6 +6,11 @@
 
 # The Documentation
 
-### [Preperation](https://github.com/kimdiallo/RPi-docker-homebridge/wiki/Getting-started) 
-   * [ Requirements ](https://github.com/kimdiallo/RPi-docker-homebridge/wiki/Getting-started#preperation)   
+###  [ Preperation ](https://github.com/kimdiallo/Pidoho/wiki/Preperation)  
+   * [ Requirements ](https://github.com/kimdiallo/Pidoho/wiki/Preperation#Requirements)   
    * [ Optional ](https://github.com/kimdiallo/Pidoho/wiki/Preparation#optional)
+
+###  [ Get started ](https://github.com/kimdiallo/Pidoho/wiki/Get-started)
+   * [ Install ](https://github.com/kimdiallo/Pidoho/wiki/Get-started#Install)
+   * [ Setup ](https://github.com/kimdiallo/Pidoho/wiki/Get-started#Setup)
+
